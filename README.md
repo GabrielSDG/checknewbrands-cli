@@ -1,6 +1,8 @@
 # CheckNewBrands CLI
 
 [![CheckNewBrands Availability](https://api.checknewbrands.com/api/v1/badge/checknewbrands.svg)](https://checknewbrands.com/en-US/check/checknewbrands?utm_source=github_cli&utm_medium=readme)
+[![Glama MCP connector](https://glama.ai/mcp/connectors/com.checknewbrands/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.checknewbrands/mcp)
+[![mcptry status](https://mcptry.com/badge/com.checknewbrands/mcp)](https://mcptry.com/servers/com.checknewbrands/mcp)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
 [![Node >= 18](https://img.shields.io/badge/Node.js-%3E%3D18-brightgreen.svg)](https://nodejs.org)
 
@@ -64,6 +66,15 @@ Connect **Claude Desktop, Cursor, VS Code, Windsurf, or any MCP-compatible AI ag
 2. `evaluate_brand_intelligence` — Brand Radio Test linguistic scoring, visual typosquatting risk, defensive domain recommendations, and official INPI/USPTO/EUIPO/WIPO trademark search portals.
 3. `compare_brands` — Agency side-by-side comparison matrix for 2–5 naming finalists with unified ranking and winner verdict.
 4. `list_supported_markets_and_pricing` — Global coverage across 62 localized editions, 27 country ccTLD checkers, and 36 billing currencies.
+
+### Try & Inspect on Glama & MCP Directories
+
+Browse all 4 annotated tools, review our **TDQS Grade A** quality score, or test the server online with [MCP Inspector](https://glama.ai/mcp/inspector) via our verified [Glama MCP connector listing](https://glama.ai/mcp/connectors/com.checknewbrands/mcp):
+
+- **Glama (Healthy · TDQS Grade A):** [glama.ai/mcp/connectors/com.checknewbrands/mcp](https://glama.ai/mcp/connectors/com.checknewbrands/mcp)
+- **MCPTRY (Security A 100/100 · Working):** [mcptry.com/servers/com.checknewbrands/mcp](https://mcptry.com/servers/com.checknewbrands/mcp)
+- **Serverdex (95/100 · Verified):** [serverdex.io/server/com-checknewbrands-mcp](https://serverdex.io/server/com-checknewbrands-mcp)
+- **SealKeeper (Owner Verified):** [sealkeeper.run/agents/checknewbrands.com/api-checknewbrands-com](https://sealkeeper.run/agents/checknewbrands.com/api-checknewbrands-com)
 
 ---
 

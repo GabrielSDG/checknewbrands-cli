@@ -1,12 +1,17 @@
 {
   "name": "checknewbrands-cli",
-  "version": "1.0.0",
-  "description": "Zero-dependency CLI to check domain (live RDAP) and social media handle availability via CheckNewBrands.com",
+  "version": "2.0.0",
+  "description": "Zero-dependency CLI & Remote MCP docs to check live ICANN RDAP domain availability (73+ TLDs) and social media handles (31+ platforms) via CheckNewBrands.com",
   "type": "module",
   "bin": {
     "checknewbrands": "./bin/checknewbrands.mjs",
     "cnb": "./bin/checknewbrands.mjs"
   },
+  "files": [
+    "bin/",
+    "README.md",
+    "LICENSE"
+  ],
   "engines": {
     "node": ">=18.0.0"
   },
@@ -18,12 +23,22 @@
     "branding",
     "rdap",
     "cli",
+    "mcp",
+    "model-context-protocol",
+    "mcp-server",
+    "ai-agents",
     "indie-hackers"
   ],
   "homepage": "https://checknewbrands.com",
+  "bugs": {
+    "url": "https://github.com/GabrielSDG/checknewbrands-cli/issues"
+  },
   "repository": {
     "type": "git",
     "url": "https://github.com/GabrielSDG/checknewbrands-cli.git"
+  },
+  "publishConfig": {
+    "access": "public"
   },
   "license": "MIT",
   "author": "CheckNewBrands <contact@checknewbrands.com>"
