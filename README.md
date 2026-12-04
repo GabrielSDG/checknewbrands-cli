@@ -37,6 +37,36 @@ npx github:GabrielSDG/checknewbrands-cli lumina --badge
 
 ---
 
+## Remote MCP Server (Model Context Protocol v2.0.0 — Business Plan)
+
+Connect **Claude Desktop, Cursor, VS Code, Windsurf, or any MCP-compatible AI agent** directly to CheckNewBrands' authoritative live RDAP + social media checker via Streamable HTTP (JSON-RPC 2.0):
+
+- **Endpoint:** `https://api.checknewbrands.com/mcp`
+- **Official MCP Registry:** `com.checknewbrands/mcp` (`v2.0.0`)
+- **Discovery Manifests:** [`/.well-known/mcp.json`](https://checknewbrands.com/.well-known/mcp.json) · [`/.well-known/oauth-protected-resource`](https://api.checknewbrands.com/.well-known/oauth-protected-resource) · [`/.well-known/agent-card.json`](https://checknewbrands.com/.well-known/agent-card.json)
+- **Authentication:** Requires a CheckNewBrands **Business Plan** API Token (`Authorization: Bearer cnb_live_...` or `X-API-Key: cnb_live_...`) generated at [app.checknewbrands.com/en-US/api-keys](https://app.checknewbrands.com/en-US/api-keys).
+
+```json
+{
+  "mcpServers": {
+    "checknewbrands": {
+      "url": "https://api.checknewbrands.com/mcp",
+      "headers": {
+        "Authorization": "Bearer cnb_live_your_business_token"
+      }
+    }
+  }
+}
+```
+
+**Annotated Read-Only MCP Tools (`readOnlyHint: true`, `destructiveHint: false`):**
+1. `check_brand_availability` — Live ICANN RDAP + DoH domain checks (73+ TLDs) and real-time social handle verification (31+ platforms) tied to your Business account quota.
+2. `evaluate_brand_intelligence` — Brand Radio Test linguistic scoring, visual typosquatting risk, defensive domain recommendations, and official INPI/USPTO/EUIPO/WIPO trademark search portals.
+3. `compare_brands` — Agency side-by-side comparison matrix for 2–5 naming finalists with unified ranking and winner verdict.
+4. `list_supported_markets_and_pricing` — Global coverage across 62 localized editions, 27 country ccTLD checkers, and 36 billing currencies.
+
+---
+
 ## Live SVG Badges for Your README
 
 Embed a real-time, Cloudflare-edge-cached availability badge in any GitHub README or blog post:
